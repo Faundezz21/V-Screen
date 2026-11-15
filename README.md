@@ -13,6 +13,10 @@
 
 ---
 
+<p align="center">
+  <img src="docs/captura.webp" alt="Ventana de Vortex-Screen mostrando un teléfono Android junto al dock lateral" width="360" />
+</p>
+
 ## 🚀 ¿Qué es Vortex-Screen?
 
 **Vortex-Screen** muestra y controla la pantalla de tu Android desde el PC:
